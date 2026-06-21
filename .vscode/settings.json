@@ -1,0 +1,12 @@
+{
+  "java.jdt.ls.java.home": "D:\\Android Studio\\jbr",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "D:\\Android Studio\\jbr",
+      "default": true
+    }
+  ],
+  "dart.flutterSdkPath": "D:\\flutter",
+  "dart.androidSdkPath": "D:\\Android_Sdk"
+}
